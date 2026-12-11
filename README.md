@@ -1,5 +1,17 @@
 # German Electricity Market Analysis: Renewable Generation and Day-Ahead Electricity Prices
 
+## Visual Overview
+
+This section presents selected visualisations from the
+analysis of German renewable electricity generation
+and day-ahead electricity prices.
+
+![Electricity Price Trend](images/electricity_prices.png)
+
+![Wind and Solar Generation](images/daily_wind_solar_generation.png)
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
 ## Project Overview
 
 This project investigates the relationship between renewable electricity generation and day-ahead electricity prices in Germany. Using Python, I collected and analysed electricity generation and market price data to explore how variations in wind and solar power generation relate to wholesale electricity prices.
@@ -96,6 +108,14 @@ Time-series visualisations were also created to examine:
 - Daily average solar electricity generation.
 - Seasonal patterns and variations in renewable electricity production.
 
+#### Electricity Price Trend
+
+![German Electricity Prices](images/electricity_prices.png)
+
+#### Daily Wind and Solar Generation
+
+![Daily Wind and Solar Generation](images/daily_wind_solar_generation.png)
+
 ### 5. Correlation Analysis
 
 Pearson and Spearman correlation coefficients were calculated to investigate the direction and strength of the relationships between wind generation, solar generation, combined renewable generation and electricity prices.
@@ -104,6 +124,18 @@ Pearson and Spearman correlation coefficients were calculated to investigate the
 - **Spearman correlation:** Evaluates the strength and direction of monotonic relationships using ranked observations.
 
 Using both measures provides complementary perspectives on the observed relationships.
+
+#### Correlation Heatmap
+
+The heatmap illustrates the direction and strength
+of the relationships between renewable generation
+and day-ahead electricity prices.
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+#### Renewable Generation vs Electricity Prices
+
+![Renewable Generation vs Prices](images/renewable_generation_vs_prices.png)
 
 ### 6. Renewable Generation Segmentation
 
@@ -115,6 +147,10 @@ Combined wind and solar generation observations were divided into four equally s
 - High
 
 The mean and median electricity prices were then calculated for each group to examine how market prices varied across different levels of renewable generation.
+
+#### Electricity Prices Across Renewable Generation Groups
+
+![Price Comparison by Renewable Generation](images/price_by_renewable_group.png)
 
 ## Key Findings and Results
 
